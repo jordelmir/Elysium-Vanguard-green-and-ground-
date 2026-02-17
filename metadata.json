@@ -1,0 +1,8 @@
+{
+  "name": "VerduraPro Enterprise",
+  "description": "Plataforma integral de gestión logística para distribución hortofrutícola.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
